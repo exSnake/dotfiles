@@ -8,7 +8,7 @@
 set -euo pipefail
 
 DEST_HOST="nas"
-DEST_DIR="/volume1/homes/exSnake/backup/mac-claude"
+DEST_DIR="/volume1/Backups/Claude"
 MAX_AGE_DAYS=3
 stamp="$JOB_LOG_DIR/claude-backup.last"
 
