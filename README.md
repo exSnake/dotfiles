@@ -202,6 +202,7 @@ generati dai template in `macos/launchd/plists/`. Ogni job passa da
 | `brew-upgrade` | ogni giorno, 4:00 | `brew update`, `upgrade --formula`, `cleanup --prune=30`, riscrive `Brewfile` (in `.gitignore`) |
 | `docker-prune` | ogni giorno, 3:30 | immagini inutilizzate da 30 giorni e build cache oltre 10 GB (i volumi restano) |
 | `cache-prune` | il 1° del mese, 11:00 | `npm cache clean`, `uv cache prune` |
+| `tm-snapshot-thin` | ogni ora, al minuto 15 | tiene solo lo snapshot locale più recente di Time Machine |
 | `claude-backup` | ogni giorno, 3:00 e 13:00 | `rsync` di `~/.claude` sul NAS, senza cancellare nulla dall'altra parte |
 
 Se all'ora prevista il Mac dorme, il job parte al risveglio.
